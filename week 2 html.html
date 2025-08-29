@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-Section Demo Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        section { margin-bottom: 40px; }
+        table { border-collapse: collapse; width: 60%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        fieldset { margin-bottom: 20px; }
+        legend { font-weight: bold; }
+        label { display: block; margin-top: 10px; }
+        input, select, textarea { margin-top: 5px; width: 100%; max-width: 400px; }
+        .media { margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Demo Web Page</h1>
+        <p>This page demonstrates lists, tables, media, and a complete HTML5 form.</p>
+    </header>
+
+    <section>
+        <h2>Favorite Programming Languages</h2>
+        <ul>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>Java</li>
+            <li>C#</li>
+            <li>Go</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Course Schedule</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Course</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>Web Development</td>
+                    <td>10:00 AM - 12:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Data Science</td>
+                    <td>2:00 PM - 4:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>Algorithms</td>
+                    <td>11:00 AM - 1:00 PM</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Gallery</h2>
+        <div class="media">
+            <img src="https://via.placeholder.com/300x200" alt="Sample Image" width="300" height="200">
+        </div>
+        <div class="media">
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+        <div class="media">
+            <video width="320" height="180" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </section>
+
+    <section>
+        <h2>Contact & Registration Form</h2>
+        <form action="#" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" required minlength="2" maxlength="50">
+
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone (Format: 123-456-7890)</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+                <label for="username">Username *</label>
+                <input type="text" id="username" name="username" required minlength="4" maxlength="20">
+
+                <label for="password">Password *</label>
+                <input type="password" id="password" name="password" required minlength="6">
+
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" name="dob" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+                <label for="language">Favorite Language</label>
+                <select id="language" name="language" required>
+                    <option value="">--Select--</option>
+                    <option value="python">Python</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="java">Java</option>
+                    <option value="csharp">C#</option>
+                    <option value="go">Go</option>
+                </select>
+
+                <label>Subscribe to newsletter?</label>
+                <input type="radio" id="subscribe_yes" name="subscribe" value="yes" required>
+                <label for="subscribe_yes" style="display:inline;">Yes</label>
+                <input type="radio" id="subscribe_no" name="subscribe" value="no">
+                <label for="subscribe_no" style="display:inline;">No</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Comments</legend>
+                <label for="comments">Comments</label>
+                <textarea id="comments" name="comments" rows="4" maxlength="300" placeholder="Your message..."></textarea>
+            </fieldset>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
